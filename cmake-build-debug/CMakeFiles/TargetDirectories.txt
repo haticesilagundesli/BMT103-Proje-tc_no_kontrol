@@ -1,0 +1,3 @@
+C:/Users/denem/CLionProjects/tckimlik/cmake-build-debug/CMakeFiles/tckimlik.dir
+C:/Users/denem/CLionProjects/tckimlik/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/denem/CLionProjects/tckimlik/cmake-build-debug/CMakeFiles/rebuild_cache.dir
